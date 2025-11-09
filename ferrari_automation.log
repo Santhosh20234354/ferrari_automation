@@ -1,0 +1,30 @@
+2025-07-02 10:55:02,815 - INFO - ====== WebDriver manager ======
+2025-07-02 10:55:04,984 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-02 10:55:05,316 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-02 10:55:05,651 - INFO - Driver [C:\Users\91861\.wdm\drivers\chromedriver\win64\138.0.7204.92\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-02 10:55:23,182 - INFO -  Cookies accepted
+2025-07-02 10:55:41,349 - INFO -  Clicked on Search link
+2025-07-02 10:55:41,557 - INFO -  Entered search term: laferrari
+2025-07-02 10:55:49,020 - INFO -  Browser closed successfully
+2025-07-28 09:10:58,950 - INFO - ====== WebDriver manager ======
+2025-07-28 09:11:01,194 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-28 09:11:01,926 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-28 09:11:02,378 - INFO - Driver [C:\Users\91861\.wdm\drivers\chromedriver\win64\138.0.7204.168\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-28 09:11:11,608 - INFO -  Cookies accepted
+2025-07-28 09:11:17,523 - INFO -  Clicked on Search link
+2025-07-28 09:11:17,725 - INFO -  Entered search term: laferrari
+2025-07-28 09:11:25,302 - INFO -  Browser closed successfully
+2025-07-29 10:09:57,896 - INFO - ====== WebDriver manager ======
+2025-07-29 10:10:00,094 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-29 10:10:01,171 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-29 10:10:02,304 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-29 10:10:07,718 - INFO - WebDriver version 138.0.7204.168 selected
+2025-07-29 10:10:07,727 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/138.0.7204.168/win32/chromedriver-win32.zip
+2025-07-29 10:10:07,727 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/138.0.7204.168/win32/chromedriver-win32.zip
+2025-07-29 10:10:08,252 - INFO - Driver downloading response is 200
+2025-07-29 10:11:21,232 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-29 10:11:26,261 - INFO - Driver has been saved in cache [C:\Users\91861\.wdm\drivers\chromedriver\win64\138.0.7204.168]
+2025-07-29 10:11:54,724 - WARNING -  No cookie banner - {e}
+2025-07-29 10:11:54,730 - ERROR -  Could not click on 'Search': {e}
+2025-07-29 10:11:54,736 - ERROR -  Could not enter search term: {e}
+2025-07-29 10:12:01,958 - INFO -  Browser closed successfully
